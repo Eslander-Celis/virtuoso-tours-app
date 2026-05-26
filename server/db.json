@@ -1,0 +1,182 @@
+{
+  "tours": [
+    {
+      "id": 1,
+      "name": "Extraordinary 5 Nordic Countries",
+      "description": "Experience the best of Finland, Estonia, Sweden, Norway, and Denmark on this comprehensive 19-day luxury journey through Northern Europe with private experiences and exceptional accommodations.",
+      "regionName": "Europe",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/w1400/16574872_2_143_0414.webp",
+      "urlToTour": "https://www.virtuoso.com/travel/luxury-tours/16628131/extraordinary-5-nordic-countries"
+    },
+    {
+      "id": 2,
+      "name": "Journey Through Spain to Morocco",
+      "description": "Discover the rich cultural heritage, stunning architecture, and vibrant flavors of Spain and Morocco on this luxurious cross-continental journey.",
+      "regionName": "Europe",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/w1400/2419_2_2_0429.webp",
+      "urlToTour": "https://www.virtuoso.com/travel/luxury-tours/16899575/journey-through-spain-to-morocco"
+    },
+    {
+      "id": 3,
+      "name": "An Intimate Himalayan Adventure: Through China, Nepal, Bhutan and India",
+      "description": "You’ll traverse four countries in three weeks, seeing epic highlights of each that will leave you in awe. Begin your travels in Beijing, traveling on to Lhasa, Kathmandu, Pokhara, Chitwan, Thimphu, Gangtey, Punakha, Paro and New Delhi.",
+      "regionName": "Asia",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/w1400/16810276_2_1_0512.webp",
+      "urlToTour": "https://www.virtuoso.com/travel/luxury-tours/15439334/an-intimate-himalayan-adventure-through-china-nepal-bhutan-and-india"
+    },
+    {
+      "id": 4,
+      "name": "Journey Through the Middle East",
+      "description": "An exclusive private tour of Egypt, Jordan, Israel, and Dubai featuring the Pyramids, luxury Nile River cruise, Petra, Wadi Rum, Jerusalem, and the Arabian Desert.",
+      "regionName": "Asia",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/h500/11690551_2_67_0510.webp",
+      "urlToTour": "https://www.virtuoso.com/travel/luxury-tours/16199783/journey-through-the-middle-east-private-luxury-middle-east-tours"
+    },
+    {
+      "id": 5,
+      "name": "A Grand Safari in Africa",
+      "description": "Explore Southern Africa’s incredible wildlife and landscapes, from Cape Town to the Serengeti, Ngorongoro Crater and the beaches of Zanzibar.",
+      "regionName": "Africa",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/h500/3368_2_144_0421.webp",
+      "urlToTour": "https://www.virtuoso.com/tours/15806790/a-grand-safari-in-africa"
+    },
+    {
+      "id": 6,
+      "name": "Great Atlantic Canadian Experience Small Group Tour",
+      "description": "Fresh salt air, sandy beaches, rocky coves, cosmopolitan cities, remote lighthouses, rich history, warm hospitality, rustic fishing villages, succulent seafood, unspoiled nature.",
+      "regionName": "Americas",
+      "urlToImage": "https://media.virtuoso.com/m/Images/Brochures/w1400/14853773_2_352_0514.webp",
+      "urlToTour": "https://www.virtuoso.com/travel/luxury-tours/18300379/great-atlantic-canadian-experience-small-group-tour"
+    }
+  ],
+  "tour-destinations": [
+    {
+      "id": 1,
+      "tourId": 1,
+      "destinationName": "Finland",
+      "days": 4,
+      "price": 4200.00,
+      "registeredAt": "2026-05-10T09:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "tourId": 1,
+      "destinationName": "Estonia",
+      "days": 3,
+      "price": 2800.00,
+      "registeredAt": "2026-05-12T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "tourId": 1,
+      "destinationName": "Sweden",
+      "days": 4,
+      "price": 3900.00,
+      "registeredAt": "2026-05-15T08:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "tourId": 1,
+      "destinationName": "Norway",
+      "days": 5,
+      "price": 5200.00,
+      "registeredAt": "2026-05-16T11:20:00.000Z"
+    },
+    {
+      "id": 5,
+      "tourId": 1,
+      "destinationName": "Denmark",
+      "days": 3,
+      "price": 3100.00,
+      "registeredAt": "2026-05-17T16:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "tourId": 2,
+      "destinationName": "Spain",
+      "days": 8,
+      "price": 6800.00,
+      "registeredAt": "2026-05-18T10:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "tourId": 2,
+      "destinationName": "Morocco",
+      "days": 7,
+      "price": 5900.00,
+      "registeredAt": "2026-05-19T14:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "tourId": 3,
+      "destinationName": "China",
+      "days": 3,
+      "price": 4500.00,
+      "registeredAt": "2026-05-20T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "tourId": 3,
+      "destinationName": "Nepal",
+      "days": 4,
+      "price": 5200.00,
+      "registeredAt": "2026-05-21T11:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "tourId": 3,
+      "destinationName": "India",
+      "days": 5,
+      "price": 9800.00,
+      "registeredAt": "2026-05-22T08:45:00.000Z"
+    },
+    {
+      "id": 11,
+      "tourId": 3,
+      "destinationName": "Bhutan",
+      "days": 4,
+      "price": 4800.00,
+      "registeredAt": "2026-05-23T10:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "tourId": 4,
+      "destinationName": "Egypt",
+      "days": 8,
+      "price": 7200.00,
+      "registeredAt": "2026-05-23T09:15:00.000Z"
+    },
+    {
+      "id": 13,
+      "tourId": 4,
+      "destinationName": "Jordan",
+      "days": 6,
+      "price": 5800.00,
+      "registeredAt": "2026-05-24T10:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "tourId": 4,
+      "destinationName": "Israel",
+      "days": 5,
+      "price": 6500.00,
+      "registeredAt": "2026-05-25T12:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "tourId": 4,
+      "destinationName": "United Arab Emirates",
+      "days": 5,
+      "price": 6800.00,
+      "registeredAt": "2026-05-26T14:45:00.000Z"
+    },
+    {
+      "id": 16,
+      "tourId": 6,
+      "destinationName": "Canada",
+      "days": 7,
+      "price": 6200.00,
+      "registeredAt": "2026-05-27T10:00:00.000Z"
+    }
+  ]
+}

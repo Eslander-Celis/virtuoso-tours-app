@@ -1,0 +1,45 @@
+
+{
+  "toolbar": {
+    "tagline": "Virtuoso is the best way to travel",
+    "home": "Home",
+    "tours": "Tours"
+  },
+  "home": {
+    "title": "Home",
+    "content": "Incredible travel experiences, curated for you."
+  },
+  "tours": {
+    "title": "Our Tours and Experiences",
+    "days": "{count} days",
+    "price": "USD {amount}",
+    "no-destinations": "No Destinations",
+    "edit": "Edit",
+    "view-on-site": "View On Site"
+  },
+  "edit-tour": {
+    "title": "Edit Tour",
+    "new-destination": "New Destination",
+    "destination": "Destination",
+    "days": "Days",
+    "price": "Price",
+    "registered-at": "Registered At",
+    "delete": "Delete",
+    "confirm-title": "Delete destination",
+    "confirm-message": "Do you want to delete {destination} from this tour?"
+  },
+  "new-destination": {
+    "title": "New Tour Destination for {tour}",
+    "country": "Country",
+    "days": "Days",
+    "price": "Price",
+    "create": "Create",
+    "cancel": "Cancel",
+    "duplicated": "This destination is already registered for this tour.",
+    "required": "Complete the form before creating the destination."
+  },
+  "page-not-found": {
+    "message": "The route {path} was not found.",
+    "home": "Return to Home"
+  }
+}

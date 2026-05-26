@@ -1,0 +1,45 @@
+
+{
+  "toolbar": {
+    "tagline": "Virtuoso es la mejor forma de viajar",
+    "home": "Inicio",
+    "tours": "Tours"
+  },
+  "home": {
+    "title": "Inicio",
+    "content": "Experiencias de viaje increíbles, seleccionadas para ti."
+  },
+  "tours": {
+    "title": "Nuestros tours y experiencias",
+    "days": "{count} días",
+    "price": "USD {amount}",
+    "no-destinations": "Sin destinos",
+    "edit": "Editar",
+    "view-on-site": "Ver en sitio"
+  },
+  "edit-tour": {
+    "title": "Editar tour",
+    "new-destination": "Nuevo destino",
+    "destination": "Destino",
+    "days": "Días",
+    "price": "Precio",
+    "registered-at": "Registrado",
+    "delete": "Eliminar",
+    "confirm-title": "Eliminar destino",
+    "confirm-message": "¿Deseas eliminar {destination} de este tour?"
+  },
+  "new-destination": {
+    "title": "Nuevo destino para {tour}",
+    "country": "País",
+    "days": "Días",
+    "price": "Precio",
+    "create": "Crear",
+    "cancel": "Cancelar",
+    "duplicated": "Este destino ya está registrado para el tour.",
+    "required": "Completa el formulario antes de crear el destino."
+  },
+  "page-not-found": {
+    "message": "La ruta {path} no fue encontrada.",
+    "home": "Volver a Inicio"
+  }
+}
